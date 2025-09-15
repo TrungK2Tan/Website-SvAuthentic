@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #191919;
+  color: #e5e5e5;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 720px;
+}
+
+h1 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.section {
+  margin: 12px 0;
+}
+
+.section-header {
+  padding: 6px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ccc;
+}
+
+.section-header .arrow {
+  margin-right: 6px;
+  transition: transform 0.2s ease;
+  font-size: 12px;
+}
+
+.section-header.open {
+  color: #fff;
+}
+
+.section-header.open .arrow {
+  transform: rotate(90deg);
+}
+
+.section-content {
+  display: none;
+  margin-top: 6px;
+  padding-left: 18px;
+}
+
+.info-item {
+  background: #2a2a2a;
+  margin: 6px 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #ddd;
+  display: flex;
+  align-items: center;
+}
+
+.info-item:hover {
+  background: #333;
+}
+.phase {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #fff;
+}
+
+.phase ul {
+  margin: 6px 0 6px 18px;
+  padding: 0;
+  list-style: disc;
+  color: #ddd;
+}
+
+.phase li {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+.note-box {
+  background: #3a3322;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 8px 0 0 0;
+  color: #e6d9b5;
+  font-size: 13px;
+}
+
+.note-box .highlight {
+  color: #ffd498;
+  font-weight: 600;
+}
+
+.phase-body {
+  display: none;
+  margin-top: 8px;
+}
+
+.phase-body.open {
+  display: block;
+}
+
+.phase-header {
+  cursor: pointer;
+  user-select: none;
+}
+/* Timeline style giống Notion */
+.timeline-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.timeline-content th,
+.timeline-content td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #333;
+  font-size: 14px;
+}
+
+.timeline-content th {
+  color: #aaa;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* Phase tags */
+.phase-tag {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+.phase1 { background: #eab308; }
+.phase2 { background: #f97316; }
+.phase3 { background: #dc2626; }
+.phase4 { background: #2563eb; }
+.phase5 { background: #16a34a; }
+
+/* Status tags */
+.status {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+.completed { background: #22c55e; }
+.pending { background: #eab308; }
+.inprogress { background: #3b82f6; }
